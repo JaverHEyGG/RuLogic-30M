@@ -6,12 +6,12 @@
 
 *100% Русский язык, Математика и Дедуктивная логика · 0% Программирования · Полный AUTO-режим*
 
-[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-RuLogic--30M%20(скоро)-FFD21E?style=for-the-badge)](https://huggingface.co/YOUR_USERNAME/RuLogic-30M)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-RuLogic--30M-FFD21E?style=for-the-badge)](https://huggingface.co/mryouegor/RuLogic-30M)
 [![Parameters](https://img.shields.io/badge/Parameters-30.29M%20(120%20MB)-3B5BFF?style=for-the-badge)](#архитектура)
 [![Val PPL](https://img.shields.io/badge/Pretrain%20Val%20PPL-7.53-10B981?style=for-the-badge)](#эволюция-v1--v2)
 [![License](https://img.shields.io/badge/License-MIT-slate?style=for-the-badge)](LICENSE)
 
-[🤗 Веса на HuggingFace (заготовка)](https://huggingface.co/YOUR_USERNAME/RuLogic-30M) ·
+[🤗 Веса на HuggingFace](https://huggingface.co/mryouegor/RuLogic-30M) ·
 [📊 Бенчмарки vs ruGPT2-125M](#бенчмарки-против-rugpt2-125m) ·
 [📈 Эволюция v1 → v2](#эволюция-v1--v2) ·
 [🏗️ Архитектура](#архитектура) ·
@@ -33,12 +33,12 @@
 
 ## 🤗 Скачать веса на HuggingFace
 
-> Веса модели, токенизатор и карточки релизов будут размещены на HuggingFace (замените `YOUR_USERNAME` на ваш логин после публикации):
+Веса в безопасном формате **BF16 `.safetensors`** (`57.8 МБ`), кастомный токенизатор и автономный скрипт запуска доступны на HuggingFace Hub:
 
 | Модель | Параметры / Вес | Ссылка |
 |---|---|---|
-| **RuLogic-30M v2.1 (SFT AUTO)** | 30.29M (~120 МБ) | [`https://huggingface.co/YOUR_USERNAME/RuLogic-30M`](https://huggingface.co/YOUR_USERNAME/RuLogic-30M) |
-| **RuLogic-30M Base (Pretrain 1.2B)** | 30.29M (~120 МБ) | [`https://huggingface.co/YOUR_USERNAME/RuLogic-30M-Base`](https://huggingface.co/YOUR_USERNAME/RuLogic-30M-Base) |
+| **RuLogic-30M v2.1 (SFT AUTO)** | 30.29M (57.8 МБ BF16) | [`mryouegor/RuLogic-30M`](https://huggingface.co/mryouegor/RuLogic-30M) |
+| **RuLogic-30M Base (Pretrain 1.2B)** | 30.29M (57.8 МБ BF16) | [`mryouegor/RuLogic-30M-Base`](https://huggingface.co/mryouegor/RuLogic-30M-Base) |
 
 ---
 
